@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Interruptor Inteligente</title>
+</head>
+<nav>
+    <ul>
+     <li><a href="index.html">conteo</a></li>
+     <li><a href="cambio.html">cambio de tamaño</a></li>
+     <li><a href="listas.html">lista de compras</a></li>
+     <li><a href="precios.html">Fortuna</a></li>
+     <li><a href="inicio.html">registro</a></li>
+
+    </ul>
+</nav>
+<body style="text-align: center; padding-top: 100px; transition: 0.3s;">
+
+    <h2 id="msg">Luz Apagada</h2>
+    <p id="count" style="font-size: 50px;">0%</p>
+
+    <button onclick="cambiar(10)">Subir Brillo</button>
+    <button onclick="cambiar(-10)">Bajar Brillo</button>
+    <button onclick="reset()">Apagar</button>
+   
+
+    <script src="ejercicio1.js"></script>
+</body>
+</html>

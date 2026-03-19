@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Registro Interactivo</title>
+</head>
+<nav>
+    <ul>
+     <li><a href="index.html">conteo</a></li>
+     <li><a href="cambio.html">cambio de tamaño</a></li>
+     <li><a href="listas.html">lista de compras</a></li>
+     <li><a href="precios.html">Fortuna</a></li>
+     <li><a href="inicio.html">registro</a></li>
+
+    </ul>
+</nav>
+<body style="text-align: center; padding-top: 50px; font-family: 'Times New Roman', Times, serif;">
+   
+    <h1>Crear Cuenta</h1>
+
+    <form id="signupForm">
+        <div style="margin-bottom: 15px;">
+            <label>Nombre:</label><br>
+            <input id="name" type="text" placeholder="Tu nombre" style="width: 100%; padding: 8px; box-sizing: border-box;">
+            <p id="nameError" style="color: red; font-size: 12px; margin: 5px 0 0 0;"></p>
+        </div>
+
+        <div style="margin-bottom: 15px;">
+            <label>Email:</label><br>
+            <input id="email" type="text" placeholder="nombre@ejemplo.com" style="width: 100%; padding: 8px; box-sizing: border-box;">
+            <p id="emailError" style="color: red; font-size: 12px; margin: 5px 0 0 0;"></p>
+        </div>
+
+        <div style="margin-bottom: 15px;">
+            <label>Contraseña:</label><br>
+            <input id="password" type="password" placeholder="Mínimo 8 caracteres" style="width: 100%; padding: 8px; box-sizing: border-box;">
+            <p id="passwordError" style="color: red; font-size: 12px; margin: 5px 0 0 0;"></p>
+        </div>
+
+        <div style="margin-bottom: 15px;">
+            <label>Confirmar Contraseña:</label><br>
+            <input id="confirm" type="password" placeholder="Repite la contraseña" style="width: 100%; padding: 8px; box-sizing: border-box;">
+            <p id="confirmError" style="color: red; font-size: 12px; margin: 5px 0 0 0;"></p>
+        </div>
+
+        <button id="submitBtn" type="submit" style="width: 100%; padding: 10px; cursor: pointer; background: #ccc; border: none; font-weight: bold;">Registrarse</button>
+    </form>
+
+    <p id="result" style="text-align: center; margin-top: 20px; font-weight: bold;"></p>
+
+    <script src="ejercicio5.js"></script>
+</body>
+</html>
